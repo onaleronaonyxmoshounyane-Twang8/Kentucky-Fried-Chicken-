@@ -1,0 +1,6 @@
+{
+  "name": "KFC - Finger Lickin' Good",
+  "description": "A premium, high-converting landing page for KFC featuring menu items, great deals, and easy ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
